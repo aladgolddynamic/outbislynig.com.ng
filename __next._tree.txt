@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/0mmvp7rllo6d5.css","style"]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/hero_team.jpg","image"]
+:HL["https://lh3.googleusercontent.com/aida-public/AB6AXuDUiOub8aZv_ZAIvTKOjWrht75meX6ISnwaT9fn_DYWhDDYoOGaPdJPNzVRAoMMjNfi3GrH4spKGu6DCc9c7ufoeF6RidqDjsju0Hfea1QwIYJfgw46L23VtHlM1yx77llRlYSWbjJk6B594ty4fqAEnqb5EpBk_P2DLCTuBgJPkrA7RLfPvll1pzcaPwbUI8_inB7Tnr9XH_v_4tM00Vo8a0rew1AhSro6n4v4xJ8IlYum45SeLuLYQ5BUqu_289Py2UN9J5nrk7ii","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"fAcYSCy1Hgslc_KtlNh1V"}
